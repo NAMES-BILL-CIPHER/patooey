@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/mortisfication/hi-sour/blob/ee3d7e4fa9fc804bd802b35a9c8b0aebe9213008/some%20fancy%20thing.png" alt="thx dean" width="500"/>
+  <img src="https://github.com/mortisfication/hi-sour/blob/ee3d7e4fa9fc804bd802b35a9c8b0aebe9213008/some%20fancy%20thing.png" alt="hmm" width="500"/>
 </p>
 
 <p align="center">  
