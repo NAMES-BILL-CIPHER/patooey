@@ -1,2 +1,1 @@
-<a href="https://sourstuff.atabook.org/"> <img src="https://github.com/NAMES-BILL-CIPHER/hm/blob/c5eab89c483e1c9647c65221e6c2d7c801f21068/Untitled2875_20261225223353.PNG" alt="sign my atabook!" width="180"/>  <a href="https://pronouns.cc/@soursourstuff">  <img src="https://github.com/mapleham/hi/blob/b328e05f7e4d2b81924db09db611c5db93dfd411/Untitled2784_20261206173220.PNG" alt="info stuff" width="150"/> <a href="https://sourstuff.straw.page/">  <img src="https://github.com/mapleham/hi/blob/92b592bda3fa5bf88fa2703ae6839611121dcdd4/Untitled2784_20261206173329.PNG" alt="info stuff" width="165"/>
-https://sourstuff.atabook.org/ https://pronouns.cc/@soursourstuff https://sourstuff.straw.page/
+
